@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+build/
+*.app
+*.dSYM
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
